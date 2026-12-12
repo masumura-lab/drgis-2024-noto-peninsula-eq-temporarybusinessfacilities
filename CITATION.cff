@@ -1,0 +1,28 @@
+# このファイルは metadata.yml から自動生成されます。直接編集しないでください。
+cff-version: 1.2.0
+message: このデータを利用する場合は、以下のとおり引用してください。
+type: dataset
+title: 令和6年能登半島地震の産業用仮設施設（中小機構助成の仮設店舗・仮設工房・仮設宿泊施設）
+abstract: '令和6年能登半島地震の被災事業者のために、中小企業基盤整備機構（中小機構）の助成を受けて県・市町が整備した産業用仮設施設（仮設店舗・事務所、仮設工房、仮設宿泊施設）について、中小機構のウェブページの情報をもとに、現地調査で位置などを一部修正してGISデータ化したものです。
+
+  40施設（仮設店舗・事務所25、仮設工房12、仮設宿泊施設3。うち整備中3）を収録しています（中小機構のページの2026年3月9日時点の情報）。
+
+  施設の位置、施設一覧、市町別集計の3つで構成します。2024年11月から作成者が個人のGitHubリポジトリで公開・更新してきたデータを、アーカイブの形式に移行したものです。'
+authors:
+- family-names: 益邑
+  given-names: 明伸
+  affiliation: 工学院大学
+version: 1.0.0
+date-released: '2026-12-12'
+license: CC-BY-4.0
+keywords:
+- 令和6年能登半島地震
+- 仮設店舗
+- 仮設工房
+- 産業用仮設施設
+- 中小企業基盤整備機構
+- 災害復興
+- 石川県
+- GIS
+url: https://masumura-lab.jp/dr_gis/datasets/drgis-2024-noto-peninsula-eq-temporarybusinessfacilities/
+repository-code: https://github.com/masumura-lab/drgis-2024-noto-peninsula-eq-temporarybusinessfacilities

@@ -1,0 +1,133 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+# このファイルから、サイトの個別ページ・CITATION.cff・.zenodo.json・README の説明欄が自動生成されます。
+
+id: drgis-2024-noto-peninsula-eq-temporarybusinessfacilities
+title:
+  ja: 令和6年能登半島地震の産業用仮設施設（中小機構助成の仮設店舗・仮設工房・仮設宿泊施設）
+  en: Temporary facilities for business (shops, workshops and lodging) built with SMRJ subsidies after the 2024 Noto Peninsula Earthquake
+description:
+  ja: |
+    令和6年能登半島地震の被災事業者のために、中小企業基盤整備機構（中小機構）の助成を受けて県・市町が整備した産業用仮設施設（仮設店舗・事務所、仮設工房、仮設宿泊施設）について、中小機構のウェブページの情報をもとに、現地調査で位置などを一部修正してGISデータ化したものです。
+    40施設（仮設店舗・事務所25、仮設工房12、仮設宿泊施設3。うち整備中3）を収録しています（中小機構のページの2026年3月9日時点の情報）。
+    施設の位置、施設一覧、市町別集計の3つで構成します。2024年11月から作成者が個人のGitHubリポジトリで公開・更新してきたデータを、アーカイブの形式に移行したものです。
+  en: |
+    Locations and attributes of temporary facilities for business (shops and offices, workshops, and lodging for workers) built by Ishikawa Prefecture and municipalities with subsidies from the Organization for Small & Medium Enterprises and Regional Innovation, JAPAN (SMRJ) after the 2024 Noto Peninsula Earthquake (40 facilities as of 9 March 2026), compiled from SMRJ's web page with positions partly corrected by field surveys. Migrated from the author's repository maintained since November 2024.
+event: 2024-noto-peninsula-eq
+regions: [七尾市, 輪島市, 珠洲市, 志賀町, 穴水町, 能登町]
+period: "2024-"
+version: 1.0.0
+release_date: "2026-12-12"
+
+creators:
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 工学院大学
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興GISデータアーカイブ」
+
+sources:
+  - text: 中小企業基盤整備機構「仮設施設整備への助成」（令和6年能登半島地震。2024年10月21日時点〜2026年3月9日時点の各回）
+    url: https://www.smrj.go.jp/reconstruction/noto_peninsula_20240101/support/temporary/index.html
+  - text: 作成者による現地調査（位置・施設の名称・愛称の確認）
+method: |
+  - 中小機構のウェブページ「仮設施設整備への助成」に掲載された施設を、1施設1点としてGISデータ化した。
+  - 位置は中小機構のページの地図の座標を基本とし、現地調査で確認できた施設は位置を修正した。
+  - 施設の名称・愛称は、現地調査等で確認できたものを記載した。
+  - 2024年11月11日の公開以降、中小機構のページの更新に合わせて2026年3月19日まで14回更新した。
+  - 主な経過：2024年11月11日 公開（2024年10月21日時点の情報）／2024年12月5日 列の見直し（2024年11月28日時点）／2026年3月19日 2026年3月9日時点の情報を反映（最終更新）。
+  - 2024年11月〜2026年3月は、作成者の個人リポジトリ（a-masumura/R06-Noto-Peninsula-EQ-temporary-facility-for-business）とGoogleスプレッドシートで公開・更新した。
+  - アーカイブへの移行時に、列名を英語にそろえ、座標を Web メルカトル（EPSG:3857）から JGD2011（EPSG:6668）の緯度経度に変換し、日付を YYYY-MM-DD 形式に統一した。旧データの FID を施設IDに使った（欠番の26は旧データの時点で削除済み）。
+  - 2024年11月〜2026年3月のデータ作成・更新は作成者が行った。アーカイブ形式への移行には Claude（Anthropic）を使用し、作成者が確認した。
+
+accuracy: |
+  - 点・緯度経度は施設の敷地の代表点であり、敷地の範囲や建物の位置を示すものではない。
+  - 現地調査で確認していない施設は、中小機構のページの地図の位置による。
+  - 面積はおよその床面積（中小機構のページによる）。
+  - 入居者数は中小機構のページの記載による事業者数で、仮設宿泊施設は空欄。
+  - 完成フラグは、供用開始日が明記されたものを「完成」、されていないものを「整備中」とした。
+  - 供用終了日（provision_end）は公表がないため現在は空欄。
+  - 中小機構の助成によらない仮設店舗（自治体・商工団体・民間の独自整備）は対象外。
+  - 中小機構のページの2026年3月9日時点の情報まで反映している。
+
+crs: 6668                       # JGD2011（地理座標）
+
+files:
+  - id: facilities_points
+    path: data/facilities.geojson
+    title: 施設の位置
+    geometry_type: Point
+
+attributes:
+  - {name: facility_id, type: string, description: 施設ID（NB＋旧データのFID。施設一覧の facility_id と結合できる）}
+  - {name: name, type: string, description: 施設の名称・愛称（現地調査等で確認できたもの）}
+  - {name: district, type: string, description: 地区（中小機構のページでの施設の呼び名）}
+  - {name: municipality, type: string, description: 所在地の市町}
+  - {name: address, type: string, description: 所在地}
+  - {name: facility_type, type: string, description: 施設種別（仮設店舗・事務所 / 仮設工房 / 仮設宿泊施設）}
+  - {name: event, type: string, description: 災害コード（アーカイブ共通。2024-noto-peninsula-eq）}
+  - {name: disaster_name, type: string, description: 災害名}
+  - {name: prefecture, type: string, description: 都道府県}
+  - {name: status, type: string, description: 整備状況（完成 / 整備中）}
+  - {name: opening_date, type: date, description: 供用開始日}
+  - {name: provision_end, type: date, description: 供用終了日（公表がないため現在は空欄）}
+  - {name: as_of, type: date, description: 出典（中小機構のページ）の情報の時点}
+  - {name: map_url, type: url, description: 地理院地図で位置を表示するURL}
+
+tables:
+  - id: facilities
+    path: data/facilities.csv
+    title: 施設一覧
+    description: 1行が1施設
+    key: [facility_id]
+    lat_column: lat
+    lon_column: lon
+    columns:
+      - {name: facility_id, type: string, description: 施設ID（NB＋旧データのFID）。facilities.geojson（施設の位置）と結合できる}
+      - {name: event, type: string, description: 災害コード（アーカイブ共通。2024-noto-peninsula-eq）}
+      - {name: disaster_name, type: string, description: 災害名}
+      - {name: prefecture, type: string, description: 都道府県}
+      - {name: municipality, type: string, description: 所在地の市町}
+      - {name: developer, type: string, description: 整備主体（石川県 / 市町）}
+      - {name: facility_type, type: string, description: 施設種別（中小機構の分類。仮設店舗・事務所 / 仮設工房 / 仮設宿泊施設）}
+      - {name: name, type: string, description: 施設の名称・愛称（現地調査等で確認できたもの）}
+      - {name: district, type: string, description: 地区（中小機構のページでの施設の呼び名）}
+      - {name: location_note, type: string, description: 立地（中小機構のページの立地の補足。例 のと里山空港敷地内）}
+      - {name: address, type: string, description: 所在地}
+      - {name: buildings, type: integer, description: 棟数, unit: 棟}
+      - {name: units, type: integer, description: 区画数, unit: 区画}
+      - {name: floor_area, type: integer, description: 面積（およその床面積）, unit: ㎡}
+      - {name: tenants, type: integer, description: 入居者数（事業者数。仮設宿泊施設は空欄）, unit: 者}
+      - {name: status, type: string, description: 整備状況（供用開始日が明記されたものは 完成、ないものは 整備中）}
+      - {name: opening_date, type: date, description: 供用開始日}
+      - {name: provision_end, type: date, description: 供用終了日（公表がないため現在は空欄）}
+      - {name: note, type: string, description: 備考（入居事業者の業種など）}
+      - {name: lat, type: number, description: 緯度（JGD2011、十進度）}
+      - {name: lon, type: number, description: 経度（JGD2011、十進度）}
+      - {name: as_of, type: date, description: 出典（中小機構のページ）の情報の時点}
+      - {name: source_url, type: url, description: 出典（中小機構のページ）}
+      - {name: map_url, type: url, description: 地理院地図で位置を表示するURL}
+  - id: municipality_summary
+    path: data/municipality-summary.csv
+    title: 市町別集計
+    key: [municipality]
+    columns:
+      - {name: municipality, type: string, description: 市町または合計}
+      - {name: row_type, type: string, description: 行の種類（municipality / total）}
+      - {name: facilities, type: integer, description: 施設数}
+      - {name: facilities_completed, type: integer, description: 施設数（完成）}
+      - {name: facilities_under_construction, type: integer, description: 施設数（整備中）}
+      - {name: facilities_shop_office, type: integer, description: 施設数（仮設店舗・事務所）}
+      - {name: facilities_workshop, type: integer, description: 施設数（仮設工房）}
+      - {name: facilities_lodging, type: integer, description: 施設数（仮設宿泊施設）}
+      - {name: buildings, type: integer, description: 棟数, unit: 棟}
+      - {name: units, type: integer, description: 区画数, unit: 区画}
+      - {name: floor_area, type: integer, description: 面積, unit: ㎡}
+      - {name: tenants, type: integer, description: 入居者数（事業者数）, unit: 者}
+      - {name: as_of, type: date, description: 出典（中小機構のページ）の情報の時点}
+
+extra_assets: []
+related_maps: []
+related_publications: []
+keywords: [令和6年能登半島地震, 仮設店舗, 仮設工房, 産業用仮設施設, 中小企業基盤整備機構, 災害復興, 石川県, GIS]

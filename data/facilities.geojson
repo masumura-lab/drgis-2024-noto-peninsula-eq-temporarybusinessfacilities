@@ -1,0 +1,1052 @@
+{
+ "type": "FeatureCollection",
+ "name": "facilities_points",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::6668"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB001",
+    "name": null,
+    "district": "七尾市一本杉町地区",
+    "municipality": "七尾市",
+    "address": "石川県七尾市一本杉町100-2、100-4、101-3、他",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-08-16",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.046830/136.963735/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9637346,
+     37.0468297
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB002",
+    "name": "NOTOMORI",
+    "district": "輪島市三井町（その2）地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市三井町洲衛10-11-1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-11-02",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.295762/136.956616/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9566158,
+     37.2957618
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB003",
+    "name": "珠洲鉢ヶ崎オートキャンプ場仮設宿泊所",
+    "district": "珠洲市蛸島町地区",
+    "municipality": "珠洲市",
+    "address": "石川県珠洲市蛸島町３６−２",
+    "facility_type": "仮設宿泊施設",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-07-31",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.444023/137.327301/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.327301,
+     37.4440231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB004",
+    "name": null,
+    "district": "珠洲市野々江町地区",
+    "municipality": "珠洲市",
+    "address": "石川県珠洲市野々江町シ シの部 15",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-09-06",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.441635/137.270433/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2704334,
+     37.4416348
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB005",
+    "name": null,
+    "district": "輪島市鳳至町上町（その1）地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市鳳至町上町123-1、123-5、124-1",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-08-01",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.396912/136.899048/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8990479,
+     37.3969116
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB006",
+    "name": null,
+    "district": "輪島市門前町本市地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市門前町本市6-40",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-09-19",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.293564/136.789612/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7896118,
+     37.2935638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB007",
+    "name": null,
+    "district": "輪島市門前町堀瑞復興広場地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市門前町鬼屋4字86",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-10-12",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.288214/136.768810/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7688098,
+     37.2882138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB008",
+    "name": null,
+    "district": "志賀町富来（その2）地区",
+    "municipality": "志賀町",
+    "address": "石川県羽咋郡志賀町富来領家町甲58-1及び59-1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-10-02",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.140871/136.725010/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7250097,
+     37.1408714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB009",
+    "name": null,
+    "district": "輪島市水守町堂端地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市水守町堂端16-2、17-3",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-04-01",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.389024/136.891240/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8912404,
+     37.3890238
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB010",
+    "name": "あなみずスマイルマルシェ",
+    "district": "穴水町大町地区",
+    "municipality": "穴水町",
+    "address": "石川県鳳珠郡穴水町字大町2-85",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-10-06",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.228686/136.906539/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.906539,
+     37.2286858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB011",
+    "name": null,
+    "district": "輪島市河井町地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町弐四部59-1、59-11、59-12",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-08-01",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.394592/136.899893/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8998926,
+     37.3945917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB012",
+    "name": null,
+    "district": "輪島市鳳至町上町（その2）地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市鳳至町上町156-22、156-25",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-08-03",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.395333/136.898464/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8984637,
+     37.3953326
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB013",
+    "name": null,
+    "district": "志賀町富来（その1）地区",
+    "municipality": "志賀町",
+    "address": "石川県羽咋郡志賀町富来領家町2-11の一部",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-09-14",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.140250/136.725248/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7252482,
+     37.1402501
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB014",
+    "name": "のと里山空港仮設宿泊所",
+    "district": "輪島市三井町（その1）地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市三井町洲衛10-11-1",
+    "facility_type": "仮設宿泊施設",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-06-30",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.294290/136.954373/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9543732,
+     37.2942904
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB015",
+    "name": null,
+    "district": "輪島市水守町四十苅地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市水守町四十苅11",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-10-18",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.389536/136.891674/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8916743,
+     37.3895364
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB016",
+    "name": null,
+    "district": "輪島市杉平町地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市杉平町大百苅70-2",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-09-12",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.381254/136.912250/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9122498,
+     37.3812538
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB017",
+    "name": "穴水のとふれあい文化センター仮設宿泊所",
+    "district": "鳳珠郡穴水町地区",
+    "municipality": "穴水町",
+    "address": "石川県鳳珠郡穴水町内浦５−２８−３",
+    "facility_type": "仮設宿泊施設",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-08-31",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.224074/136.922173/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9221727,
+     37.2240742
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB018",
+    "name": null,
+    "district": "輪島市堀町地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市堀町16-1-21他",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-01-23",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.396997/136.890871/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8908708,
+     37.3969969
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB019",
+    "name": null,
+    "district": "珠洲市正院町地区",
+    "municipality": "珠洲市",
+    "address": "石川県珠洲市正院町正院18部35番1及び石川県珠洲市正院町正院わの部33番1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-01-16",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.443943/137.287826/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2878265,
+     37.443943
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB020",
+    "name": null,
+    "district": "七尾市和倉町地区",
+    "municipality": "七尾市",
+    "address": "石川県七尾市和倉町ヲ部9番地、10番地",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-01-17",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.087511/136.918468/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9184681,
+     37.0875106
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB021",
+    "name": null,
+    "district": "輪島市門前町旧酒井家跡地地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市門前町走出6字12-2、鬼屋4字90-2",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-10-12",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.289085/136.768814/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7688141,
+     37.2890854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB022",
+    "name": null,
+    "district": "輪島市門前町禅の里広場地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市門前町走出5字5、6字30-1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-10-12",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.290196/136.768921/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7689209,
+     37.2901955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB023",
+    "name": null,
+    "district": "輪島市河井町（その2）地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町六部51-16",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-12-12",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.394272/136.911252/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9112517,
+     37.3942719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB024",
+    "name": null,
+    "district": "輪島市河井町（その3）地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町五部93-24及び41-32",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2024-12-03",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.393398/136.908412/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9084124,
+     37.393398
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB025",
+    "name": null,
+    "district": "輪島市河井町五月町地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町23部1-42",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-01-01",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.391510/136.902185/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9021854,
+     37.3915101
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB027",
+    "name": null,
+    "district": "輪島市観音町子ども広場前地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町五部239番地",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-01-10",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.394335/136.908078/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9080777,
+     37.3943354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB028",
+    "name": null,
+    "district": "能登町宇出津新港地区",
+    "municipality": "能登町",
+    "address": "石川県鳳珠郡能登町宇出津新港3-2-1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-04-10",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.298471/137.148310/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.1483101,
+     37.2984706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB029",
+    "name": null,
+    "district": "輪島市水守町四十苅（その2）地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市水守町四十苅11",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-03-27",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.389663/136.891674/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8916743,
+     37.3896628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB030",
+    "name": null,
+    "district": "輪島市観音町復興通り地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町五部250番地、五部244番地2",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-04-01",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.394873/136.900169/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9001685,
+     37.3948731
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB031",
+    "name": null,
+    "district": "輪島市わいち商店会西地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町四部91番地及び95番地",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-06-24",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.395103/136.904467/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9044674,
+     37.3951028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB032",
+    "name": null,
+    "district": "輪島市旭町地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町2部142-1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-07-31",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.394638/136.902344/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9023442,
+     37.3946378
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB033",
+    "name": null,
+    "district": "輪島市祇園地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町24部1-4",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-07-16",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.392942/136.900606/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.900606,
+     37.3929422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB034",
+    "name": null,
+    "district": "輪島市観音町重蔵神社前地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町5部285",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-07-24",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.393974/136.906855/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9068553,
+     37.3939735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB035",
+    "name": null,
+    "district": "輪島市弥生町地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町6部14-25他",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-08-19",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.394437/136.909638/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9096378,
+     37.3944374
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB036",
+    "name": null,
+    "district": "輪島市わいち商店街東地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町4部80番地、4部78番甲、4部78番乙、4部79番",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-12-10",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.394707/136.905236/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9052362,
+     37.3947069
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB037",
+    "name": null,
+    "district": "輪島市町野地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市町野町粟蔵ニ80-10、粟蔵二80-12",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2025-12-09",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.423379/137.089890/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0898897,
+     37.4233789
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB038",
+    "name": null,
+    "district": "能登町小木地区",
+    "municipality": "能登町",
+    "address": "石川県鳳珠郡能登町字小木レ1番地、2番地1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "完成",
+    "opening_date": "2026-02-26",
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.302098/137.226649/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2266491,
+     37.3020976
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB039",
+    "name": null,
+    "district": "輪島市河井町（その４）地区",
+    "municipality": "輪島市",
+    "address": "石川県輪島市河井町1部1-1、1-2、1-9、2-1",
+    "facility_type": "仮設工房",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "整備中",
+    "opening_date": null,
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.394627/136.900579/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9005792,
+     37.3946271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB040",
+    "name": null,
+    "district": "七尾市能登島鰀目地区",
+    "municipality": "七尾市",
+    "address": "石川県七尾市能登島鰀目町55-74、33-86-1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "整備中",
+    "opening_date": null,
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.156559/137.048535/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0485354,
+     37.1565593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "facility_id": "NB041",
+    "name": null,
+    "district": "穴水町川島地区",
+    "municipality": "穴水町",
+    "address": "石川県鳳珠郡穴水町字川島イ25-1",
+    "facility_type": "仮設店舗・事務所",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "status": "整備中",
+    "opening_date": null,
+    "provision_end": null,
+    "as_of": "2026-03-09",
+    "map_url": "https://maps.gsi.go.jp/#17/37.229911/136.906474/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9064736,
+     37.229911
+    ]
+   }
+  }
+ ]
+}

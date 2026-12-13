@@ -1,0 +1,38 @@
+{
+  "upload_type": "dataset",
+  "title": "令和6年能登半島地震の産業用仮設施設（中小機構助成の仮設店舗・仮設工房・仮設宿泊施設） / Temporary facilities for business (shops, workshops and lodging) built with SMRJ subsidies after the 2024 Noto Peninsula Earthquake",
+  "description": "<p>令和6年能登半島地震の被災事業者のために、中小企業基盤整備機構（中小機構）の助成を受けて県・市町が整備した産業用仮設施設（仮設店舗・事務所、仮設工房、仮設宿泊施設）について、中小機構のウェブページの情報をもとに、現地調査で位置などを一部修正してGISデータ化したものです。</p><p>40施設（仮設店舗・事務所25、仮設工房12、仮設宿泊施設3。うち整備中3）を収録しています（中小機構のページの2026年3月9日時点の情報）。</p><p>施設の位置、施設一覧、市町別集計の3つで構成します。2024年11月から作成者が個人のGitHubリポジトリで公開・更新してきたデータを、アーカイブの形式に移行したものです。</p><p>Locations and attributes of temporary facilities for business (shops and offices, workshops, and lodging for workers) built by Ishikawa Prefecture and municipalities with subsidies from the Organization for Small & Medium Enterprises and Regional Innovation, JAPAN (SMRJ) after the 2024 Noto Peninsula Earthquake (40 facilities as of 9 March 2026), compiled from SMRJ's web page with positions partly corrected by field surveys. Migrated from the author's repository maintained since November 2024.</p><h4>出典資料 / Sources</h4><ul><li>中小企業基盤整備機構「仮設施設整備への助成」（令和6年能登半島地震。2024年10月21日時点〜2026年3月9日時点の各回）</li><li>作成者による現地調査（位置・施設の名称・愛称の確認）</li></ul>",
+  "creators": [
+    {
+      "name": "益邑, 明伸",
+      "affiliation": "工学院大学"
+    },
+    {
+      "name": "前山, 倫子"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "令和6年能登半島地震",
+    "仮設店舗",
+    "仮設工房",
+    "産業用仮設施設",
+    "中小企業基盤整備機構",
+    "災害復興",
+    "石川県",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-2024-noto-peninsula-eq-temporarybusinessfacilities/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

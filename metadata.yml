@@ -130,6 +130,8 @@ tables:
       - {name: as_of, type: date, description: 出典（中小機構のページ）の情報の時点}
 
 extra_assets: []
-related_maps: []
+related_maps:
+  - title: 令和6年能登半島地震 産業用仮設施設（ダッシュボード）
+    url: https://masumura-lab.jp/dr_gis/dashboards/2024noto-business/
 related_publications: []
 keywords: [令和6年能登半島地震, 仮設店舗, 仮設工房, 産業用仮設施設, 中小企業基盤整備機構, 災害復興, 石川県, GIS]

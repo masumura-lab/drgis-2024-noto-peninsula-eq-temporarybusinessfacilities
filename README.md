@@ -3,6 +3,7 @@
 [災害復興GISデータアーカイブ](https://masumura-lab.jp/dr_gis/) のデータセットです。令和6年能登半島地震の被災事業者のために中小機構の助成で整備された産業用仮設施設を、**40施設**（仮設店舗・事務所25、仮設工房12、仮設宿泊施設3。うち整備中3）収録しています（中小機構のページの2026年3月9日時点の情報）。
 
 - 最新版のダウンロード：[Releases](../../releases/latest)
+- ダッシュボード（地図・一覧）：https://masumura-lab.jp/dr_gis/dashboards/2024noto-business/
 - ライセンス：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
 - 引用：このリポジトリの「Cite this repository」を使ってください
 - 列の説明：[metadata.yml](metadata.yml)
@@ -162,6 +163,10 @@
 | `provision_end` | 日付 | 供用終了日（公表がないため現在は空欄） |
 | `as_of` | 日付 | 出典（中小機構のページ）の情報の時点 |
 | `map_url` | URL | 地理院地図で位置を表示するURL |
+
+## 関連情報
+
+- 地図：[令和6年能登半島地震 産業用仮設施設（ダッシュボード）](https://masumura-lab.jp/dr_gis/dashboards/2024noto-business/)
 
 ## 引用
 
